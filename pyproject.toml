@@ -10,7 +10,14 @@ readme = "README.md"
 license = "BSD-3-Clause"
 license-files = ["LICENSE", "NOTICE", "reference/miningsuite/LICENSE.txt"]
 requires-python = ">=3.12"
-authors = [{ name = "Juan Sebastián Gómez-Cañón" }]
+authors = [
+    { name = "Juan Sebastián Gómez-Cañón" },
+    { name = "Olivier Lartillot" },
+    { name = "Petri Toiviainen" },
+    { name = "Tuomas Eerola" },
+    { name = "Perfecto Herrera" },
+    { name = "Daniel L. Bowling" },
+]
 keywords = ["music", "audio", "MIR", "music information retrieval", "music psychology", "MIRtoolbox", "feature extraction"]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",

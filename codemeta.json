@@ -10,7 +10,12 @@
       "@id": "https://orcid.org/0000-0002-2544-6311",
       "givenName": "Juan Sebastián",
       "familyName": "Gómez-Cañón"
-    }
+    },
+    {"@type": "Person", "givenName": "Olivier", "familyName": "Lartillot"},
+    {"@type": "Person", "givenName": "Petri", "familyName": "Toiviainen"},
+    {"@type": "Person", "givenName": "Tuomas", "familyName": "Eerola"},
+    {"@type": "Person", "givenName": "Perfecto", "familyName": "Herrera"},
+    {"@type": "Person", "givenName": "Daniel L.", "familyName": "Bowling"}
   ],
   "license": "https://spdx.org/licenses/BSD-3-Clause",
   "codeRepository": "https://github.com/juansgomez87/py-mir-toolbox",
